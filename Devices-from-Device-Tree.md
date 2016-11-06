@@ -32,31 +32,31 @@ Matches: msm8996pro-pmi8996-le_zl1-dvt1.dts
      + msm8996-le_zl1-dvt1.dtsi
        + msm8996-le_zl1-evt.dtsi
          + msm8996-mtp.dtsi
-           + msm8996-pinctrl.dtsi
-           + msm8996-wsa881x.dtsi
-           + msm8996-mdss-panels.dtsi
-             + dsi-panel-sharp-dualmipi-wqxga-video.dtsi
-             + dsi-panel-nt35597-dualmipi-wqxga-video.dtsi
-             + dsi-panel-nt35597-dualmipi-wqxga-cmd.dtsi
-             + dsi-panel-nt35597-dsc-wqxga-video.dtsi
-             + dsi-panel-jdi-dualmipi-video.dtsi
-             + dsi-panel-jdi-dualmipi-cmd.dtsi
-             + dsi-panel-jdi-4k-dualmipi-video-nofbc.dtsi
-             + dsi-panel-sim-video.dtsi
-             + dsi-panel-sim-dualmipi-video.dtsi
-             + dsi-panel-sim-cmd.dtsi
-             + dsi-panel-sim-dualmipi-cmd.dtsi
-             + dsi-panel-nt35597-dsc-wqxga-cmd.dtsi
-             + dsi-panel-hx8379a-truly-fwvga-video.dtsi
-             + dsi-panel-r69007-dualdsi-wqxga-cmd.dtsi
-             + dsi-adv7533-720p.dtsi
-             + dsi-adv7533-1080p.dtsi
-             + dsi-panel-nt35950-dsc-4k-cmd.dtsi
-             + dsi-panel-sharp-dualmipi-1080p-120hz.dtsi
-             + dsi-panel-sharp-1080p-cmd.dtsi
-             + dsi-panel-sharp-dsc-4k-video.dtsi
-             + dsi-panel-sharp-dsc-4k-cmd.dtsi
-           + batterydata-itech-3000mah.dtsi
+         | + msm8996-pinctrl.dtsi
+         | + msm8996-wsa881x.dtsi
+         | + msm8996-mdss-panels.dtsi
+         | | + dsi-panel-sharp-dualmipi-wqxga-video.dtsi
+         | | + dsi-panel-nt35597-dualmipi-wqxga-video.dtsi
+         | | + dsi-panel-nt35597-dualmipi-wqxga-cmd.dtsi
+         | | + dsi-panel-nt35597-dsc-wqxga-video.dtsi
+         | | + dsi-panel-jdi-dualmipi-video.dtsi
+         | | + dsi-panel-jdi-dualmipi-cmd.dtsi
+         | | + dsi-panel-jdi-4k-dualmipi-video-nofbc.dtsi
+         | | + dsi-panel-sim-video.dtsi
+         | | + dsi-panel-sim-dualmipi-video.dtsi
+         | | + dsi-panel-sim-cmd.dtsi
+         | | + dsi-panel-sim-dualmipi-cmd.dtsi
+         | | + dsi-panel-nt35597-dsc-wqxga-cmd.dtsi
+         | | + dsi-panel-hx8379a-truly-fwvga-video.dtsi
+         | | + dsi-panel-r69007-dualdsi-wqxga-cmd.dtsi
+         | | + dsi-adv7533-720p.dtsi
+         | | + dsi-adv7533-1080p.dtsi
+         | | + dsi-panel-nt35950-dsc-4k-cmd.dtsi
+         | | + dsi-panel-sharp-dualmipi-1080p-120hz.dtsi
+         | | + dsi-panel-sharp-1080p-cmd.dtsi
+         | | + dsi-panel-sharp-dsc-4k-video.dtsi
+         | | + dsi-panel-sharp-dsc-4k-cmd.dtsi
+         | + batterydata-itech-3000mah.dtsi
          + msm8996-pinctrl-le_zl1.dtsi
          + zs-goodix-fp.dtsi
          + dsi-panel-ft8716-1080p-video.dtsi
