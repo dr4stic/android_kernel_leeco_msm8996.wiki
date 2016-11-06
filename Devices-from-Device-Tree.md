@@ -4,30 +4,30 @@ Matches: msm8996pro-pmi8996-le_zl1-dvt1.dts
 
     msm8996pro-pmi8996-le_zl1-dvt1.dts
      + msm8996pro.dtsi
-       + msm8996-v3.dtsi
-         + msm8996.dtsi
-           + skeleton64.dtsi
-           + msm8996-ion.dtsi
-           + msm8996-mdss.dtsi
-           + msm8996-mdss-pll.dtsi
-           + msm8996-smp2p.dtsi
-           + msm8996-ipcrouter.dtsi
-           + msm-gdsc-8996.dtsi
-           + msm8996-bus.dtsi
-           + msm-rdbg.dtsi
-           + msm8996-blsp.dtsi
-           + msm-pm8994-rpm-regulator.dtsi
-           + msm-pm8994.dtsi
-           + msm-pmi8994.dtsi
-           + msm8996-regulator.dtsi
-           + msm8996-camera.dtsi
-           + msm8996-gpu.dtsi
-           + msm8996-pm.dtsi
-           + msm-arm-smmu-8996.dtsi
-             + msm-arm-smmu.dtsi
-           + msm8996-vidc.dtsi
-         + msm8996-coresight-v3.dtsi
-         + msm-arm-smmu-impl-defs-8996-v3.dtsi
+     | + msm8996-v3.dtsi
+     |   + msm8996.dtsi
+     |   | + skeleton64.dtsi
+     |   | + msm8996-ion.dtsi
+     |   | + msm8996-mdss.dtsi
+     |   | + msm8996-mdss-pll.dtsi
+     |   | + msm8996-smp2p.dtsi
+     |   | + msm8996-ipcrouter.dtsi
+     |   | + msm-gdsc-8996.dtsi
+     |   | + msm8996-bus.dtsi
+     |   | + msm-rdbg.dtsi
+     |   | + msm8996-blsp.dtsi
+     |   | + msm-pm8994-rpm-regulator.dtsi
+     |   | + msm-pm8994.dtsi
+     |   | + msm-pmi8994.dtsi
+     |   | + msm8996-regulator.dtsi
+     |   | + msm8996-camera.dtsi
+     |   | + msm8996-gpu.dtsi
+     |   | + msm8996-pm.dtsi
+     |   | + msm-arm-smmu-8996.dtsi
+     |   | | + msm-arm-smmu.dtsi
+     |   | + msm8996-vidc.dtsi
+     |   + msm8996-coresight-v3.dtsi
+     |   + msm-arm-smmu-impl-defs-8996-v3.dtsi
      + msm-pmi8996.dtsi
      + msm8996-le_zl1-dvt1.dtsi
        + msm8996-le_zl1-evt.dtsi
