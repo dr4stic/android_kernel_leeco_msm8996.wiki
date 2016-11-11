@@ -13,6 +13,7 @@ vl53L0
 * https://android.googlesource.com/kernel/msm/+/android-7.1.0_r0.2/drivers/input/misc/vl53L0/
 
 DRV260X haptics driver family (todo yet):
+* http://www.ti.com/tool/drv260xsw-linux
 * https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/drivers/input/misc/drv260x.c
 * https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/include/dt-bindings/input/ti-drv260x.h
 * https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/linux/platform_data/drv260x-pdata.h
