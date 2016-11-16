@@ -33,7 +33,7 @@ Matches: msm8996pro-pmi8996-le_zl1-dvt1.dts
        + msm8996-le_zl1-evt.dtsi
          + msm8996-mtp.dtsi
          | + msm8996-pinctrl.dtsi
-         | + msm8996-wsa881x.dtsi
+         | + msm8996-wsa881x.dtsi ("qcom,swr-wcd"; "qcom,wsa881x") Audio/Soundwire
          | + msm8996-mdss-panels.dtsi
          | | + dsi-panel-sharp-dualmipi-wqxga-video.dtsi
          | | + dsi-panel-nt35597-dualmipi-wqxga-video.dtsi
